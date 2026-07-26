@@ -77,7 +77,7 @@ const Sidebar = () => {
 
             {/* Upgrade Card */}
 
-            <div className="p-5 " >
+            <div className="p-5 bottom-0 " >
 
                 <div className='relative rounded-3xl  bg-[linear-gradient(135deg,#333333_33%,#000000_100%)] p-6 text-white'>
 

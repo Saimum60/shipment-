@@ -1,6 +1,9 @@
 import React from 'react'
 import Sidebar from './SideBar'
 import NavBar from './NavBar'
+import ChartDeshbord from './shipmentChart/ChartDeshbord'
+import Categori from './categori/Categori'
+import MainData from './recrentshipment/MainData'
 
 
 
@@ -15,8 +18,11 @@ const Home = () => {
   </div>
 
   {/* Right */}
-  <div className="col-span-10">
+  <div className="col-span-10 px-5">
    <NavBar/>
+   <ChartDeshbord/>
+   <Categori/>
+   <MainData/>
   </div>
 </div>
     </section>
