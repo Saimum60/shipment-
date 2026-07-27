@@ -11,7 +11,7 @@ export default function App() {
   return (
     <Routes>
       <Route 
-        path="/dashboard" 
+        path="/" 
         element={
           <LoginPage 
             onLoginSuccess={() => navigate('/home')} 
