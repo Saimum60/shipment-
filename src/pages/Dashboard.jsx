@@ -4,7 +4,7 @@ import Home from '../components/Home'
 
 const Dashboard = () => {
   return (
-   <Home/>
+   <h1>hi</h1>
   )
 }
 

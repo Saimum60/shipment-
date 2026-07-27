@@ -51,7 +51,7 @@ const Footer = ({
   ];
 
   return (
-    <footer className="w-full bg-[#f1f1f1] px-6 py-4 md:px-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 text-sm text-gray-600 border-t border-gray-200">
+    <footer className="w-full   bg-[#f1f1f1] px-6 py-4 md:px-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 text-sm text-gray-600 border-t border-gray-200">
       
       {/* Left Section: Copyright & Navigation */}
       <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-8">
