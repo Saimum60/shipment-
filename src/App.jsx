@@ -31,7 +31,7 @@ export default function App() {
       />
 
       <Route path="/home" element={<Home />} />
-      {/* <Route path="/dashboard" element={<Dashboard />} /> */}
+      <Route path="/dashboard" element={<Dashboard />} />
       
       {/* Fallback routes for other sidebar links */}
       <Route path="/analytics" element={<Home />} />

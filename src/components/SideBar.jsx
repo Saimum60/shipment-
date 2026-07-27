@@ -25,7 +25,7 @@ const Sidebar = () => {
   };
 
   return (
-    <aside className="w-72 h-screen bg-white flex flex-col justify-between overflow-y-auto border-r border-gray-100">
+    <aside className="h-screen bg-white  justify-between   ">
       <div>
         {/* Logo */}
         <div className="px-7 py-6 border-b">
@@ -166,13 +166,13 @@ const Sidebar = () => {
       </div>
 
       {/* Upgrade Card */}
-      <div className="p-5">
+      <div className="p-5 ">
         <div className="relative rounded-3xl bg-[linear-gradient(135deg,#333333_33%,#000000_100%)] p-6 text-white overflow-hidden shadow-lg">
           <div className="absolute right-0 top-0 opacity-80 pointer-events-none">
             <img className="h-24 w-16 object-cover" src={Bg} alt="Card Background" />
           </div>
 
-          <h2 className="text-xl pr-6 font-bold font-nunito leading-snug">
+          <h2 className="text-xl pr-25  font-bold font-nunito leading-snug">
             Loving ShipNow Free?
           </h2>
 
