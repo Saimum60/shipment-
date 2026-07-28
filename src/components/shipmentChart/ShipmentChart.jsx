@@ -57,7 +57,7 @@ const ShipmentChart=()=> {
 
       {/* Chart */}
 
-      <div className="h-52 mt-6">
+      <div className="h-70 mt-6">
 
         <ResponsiveContainer width="100%" height="100%">
 

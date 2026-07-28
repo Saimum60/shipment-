@@ -1,34 +1,38 @@
-import React from 'react'
-import { HiOutlineTruck } from 'react-icons/hi'
+import React from "react";
+import { HiOutlineTruck } from "react-icons/hi";
 
 const StatCard = () => {
   return (
-     <div className="bg-white rounded-2xl p-5 shadow-sm">
-
-      <div className="flex justify-between">
-
-        <div>
-          <p className="text-gray-500 text-sm">
+    <div className="w-full bg-white rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 p-4 sm:p-5 lg:p-6">
+      <div className="flex items-center justify-between">
+        {/* Left */}
+        <div className="flex-1">
+          <p className="text-xs sm:text-sm text-gray-500 font-medium">
             Active Shipments
           </p>
 
-          <h2 className="text-4xl font-bold mt-2">
+          <h2 className="mt-2 text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-800">
             1,284
           </h2>
 
-          <p className="text-green-500 mt-3 text-sm">
-            +8.7%
-          </p>
+          <div className="mt-3 flex items-center gap-2">
+            <span className="text-green-500 font-semibold text-sm">
+              +8.7%
+            </span>
+
+            <span className="text-xs text-gray-400">
+              vs last month
+            </span>
+          </div>
         </div>
 
-        <div className="w-14 h-14 rounded-xl bg-violet-500 flex items-center justify-center text-white text-2xl">
-          <HiOutlineTruck />
+        {/* Right */}
+        <div className="flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-xl bg-violet-500 text-white">
+          <HiOutlineTruck className="text-2xl sm:text-3xl" />
         </div>
-
       </div>
-
     </div>
-  )
-}
+  );
+};
 
-export default StatCard
+export default StatCard;

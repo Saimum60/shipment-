@@ -72,7 +72,7 @@ const ProfitSummary = () => {
 
       {/* Chart */}
 
-      <div className="h-44 mt-4">
+      <div className="h-62 mt-4">
 
         <ResponsiveContainer width="100%" height="100%">
 

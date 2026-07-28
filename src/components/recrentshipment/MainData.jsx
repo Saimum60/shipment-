@@ -6,11 +6,11 @@ const MainData = () => {
   return (
     <div className="grid grid-cols-12 gap-6">
 
-  <div className="col-span-9">
+  <div className="col-span-8">
     <RecentShipments />
   </div>
 
-  <div className="col-span-3">
+  <div className="col-span-4">
     <RecentActivity />
   </div>
 

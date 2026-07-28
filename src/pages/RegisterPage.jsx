@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 
-export default function RegisterPage({ goToLogin, onRegisterSuccess }) {
+const RegisterPage =({ goToLogin, onRegisterSuccess }) =>{
   const [formData, setFormData] = useState({ name: '', email: '', password: '' });
 
   const handleSubmit = (e) => {
@@ -68,3 +68,5 @@ export default function RegisterPage({ goToLogin, onRegisterSuccess }) {
     </div>
   );
 }
+
+export default  RegisterPage

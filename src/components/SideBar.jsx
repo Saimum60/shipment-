@@ -7,13 +7,15 @@ import Bg from '../assets/ban.png';
 // Icons
 import { FiChevronDown, FiLogOut } from 'react-icons/fi';
 import { RxDashboard } from 'react-icons/rx';
-import { MdOutlineLocalShipping } from 'react-icons/md';
+import { MdOutlineLocalShipping, MdOutlineNotificationsActive } from 'react-icons/md';
 import { IoAnalytics, IoCalendarOutline } from 'react-icons/io5';
 import { TbDeviceAnalytics } from 'react-icons/tb';
 import { PiWarehouse } from 'react-icons/pi';
 import { BsTruckFront } from 'react-icons/bs';
 import { FcBusinessman } from 'react-icons/fc';
 import { LiaFileInvoiceSolid } from 'react-icons/lia';
+import { RiMessage2Line } from 'react-icons/ri';
+import { CiSettings } from 'react-icons/ci';
 
 const Sidebar = () => {
   const [showLogout, setShowLogout] = useState(false);
@@ -25,7 +27,7 @@ const Sidebar = () => {
   };
 
   return (
-    <aside className="h-screen bg-white  justify-between   ">
+    <aside className="hidden md:block bg-white  justify-between  font-nunito">
       <div>
         {/* Logo */}
         <div className="px-7 py-6 border-b">
@@ -79,8 +81,8 @@ const Sidebar = () => {
 
         {/* Menu Links */}
         <div className="px-4 mt-5">
-          <ul className="flex flex-col gap-2 font-nunito font-semibold">
-            <li>
+          <ul className="flex flex-col gap-2 font-nunito font-semibold border-b border-[#F0F0F0]">
+            <li className=''>
               <Link
                 className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-violet-100 hover:text-[#2A1298] transition-colors"
                 to="/dashboard"
@@ -160,6 +162,18 @@ const Sidebar = () => {
                 <LiaFileInvoiceSolid className="text-lg" />
                 <span>Invoices & Billing</span>
               </Link>
+            </li>
+          </ul>
+
+
+
+
+
+          <ul className='pt-8'>
+            <li>
+                <Link  className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-violet-100 hover:text-[#2A1298] transition-colors"><RiMessage2Line /><span>Message</span></Link>
+                <Link className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-violet-100 hover:text-[#2A1298] transition-colors"><MdOutlineNotificationsActive /><span>Notification</span></Link>
+                <Link className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-violet-100 hover:text-[#2A1298] transition-colors"><CiSettings /><span>Settings</span></Link>
             </li>
           </ul>
         </div>

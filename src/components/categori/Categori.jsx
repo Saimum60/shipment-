@@ -7,7 +7,7 @@ const Categori = () => {
     return (
         <div className="grid grid-cols-12 gap-6 pt-5 pb-5 ">
 
-            <div className='col-span-9 '>
+            <div className='col-span-8 '>
                 <div className="grid grid-cols-2 gap-6 ">
                     <ProductCategories />
                     <ShipmentMap />
@@ -15,7 +15,7 @@ const Categori = () => {
 
             </div>
 
-            <div className="col-span-3">
+            <div className="col-span-4">
                 <ShipmentAlerts />
             </div>
 

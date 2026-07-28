@@ -4,12 +4,12 @@ import Im2 from '../assets/im2.png';
 import It from '../assets/symbol.png';
 import lg from '../assets/sym.png';
 
-export default function LoginPage({ onLoginSuccess, goToRegister }) {
+const LoginPage =({ onLoginSuccess, goToRegister }) => {
   const [showPassword, setShowPassword] = useState(false);
   const [formData, setFormData] = useState({
     email: '',
     password: '',
-    rememberMe: true,
+    rememberMe: false,
   });
 
   const handleChange = (e) => {
@@ -31,11 +31,15 @@ export default function LoginPage({ onLoginSuccess, goToRegister }) {
   };
 
   return (
-    <div className="min-h-screen max-w-[1440px] mx-auto  flex flex-col md:flex-row font-nunito bg-white">
-      {/* LEFT SECTION (Purple Branding) */}
+    <section className='  '>
+
+      <div className="min-h-screen max-w-full flex flex-col md:flex-row font-nunito bg-white">
+
+      {/* LEFT SECTION  */} 
+
       <div className="w-full md:w-1/2 bg-[#856DF3] text-white flex flex-col justify-between p-8 lg:p-12 relative overflow-hidden">
-        <div className="flex items-center space-x-2 z-10">
-          <div className="relative flex flex-col justify-between items-center">
+        <div className="flex items-center space-x-2 z-10 justify-center pt-20">
+          <div className="relative ">
             <img src={It} alt="ShipNow Logo Icon" className="" />
           </div>
           <span className="font-black italic text-4xl tracking-wider uppercase">
@@ -51,7 +55,7 @@ export default function LoginPage({ onLoginSuccess, goToRegister }) {
               className="w-full h-full object-cover"
             />
           </div>
-          <div className="absolute bottom-60 left-100 sm:right-6 lg:right-10 w-32 h-44 sm:w-36 sm:h-48 rounded-xl overflow-hidden shadow-xl z-10">
+          <div className="absolute  bottom-60 left-130 sm:right-6 lg:right-10 w-32 h-44 sm:w-36 sm:h-48 rounded-xl overflow-hidden shadow-xl z-10">
             <img
               src={Im2}
               alt="Customer Scanning Package"
@@ -93,12 +97,7 @@ export default function LoginPage({ onLoginSuccess, goToRegister }) {
               <label className="block text-xs font-bold text-gray-700 mb-1.5">
                 Email Address
               </label>
-              <input
-                type="email"
-                name="email"
-                value={formData.email}
-                onChange={handleChange}
-                placeholder="Enter a valid email address"
+              <input type="email" name="email" value={formData.email} onChange={handleChange} placeholder="Enter a valid email address"
                 required
                 className="w-full px-4 py-3 rounded-lg bg-gray-100/70 border border-transparent text-gray-800 placeholder-gray-400 text-sm focus:outline-none focus:bg-white focus:border-[#7C66EE] transition-all"
               />
@@ -204,5 +203,8 @@ export default function LoginPage({ onLoginSuccess, goToRegister }) {
         </div>
       </div>
     </div>
+    </section>
   );
 }
+
+export default LoginPage

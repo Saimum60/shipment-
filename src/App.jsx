@@ -4,6 +4,7 @@ import LoginPage from './pages/LoginPage';
 import RegisterPage from './pages/RegisterPage';
 import Home from './components/Home';
 import Dashboard from './pages/Dashboard';
+import AllShipment from './shipment/AllShipment';
 
 export default function App() {
   const navigate = useNavigate();
@@ -32,11 +33,9 @@ export default function App() {
 
       <Route path="/home" element={<Home />} />
       <Route path="/dashboard" element={<Dashboard />} />
-      
-      {/* Fallback routes for other sidebar links */}
       <Route path="/analytics" element={<Home />} />
       <Route path="/calendar" element={<Home />} />
-      <Route path="/shipments" element={<Home />} />
+      <Route path="/shipments" element={<AllShipment />} />
       <Route path="/tracking" element={<Home />} />
       <Route path="/warehouse" element={<Home />} />
       <Route path="/fleets" element={<Home />} />

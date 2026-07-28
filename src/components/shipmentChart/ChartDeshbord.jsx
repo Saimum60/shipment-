@@ -13,7 +13,7 @@ const ChartDeshbord = () => {
     <div className="grid grid-cols-12 gap-6">
 
   {/* Left */}
-  <div className="col-span-9 space-y-6">
+  <div className="col-span-8 space-y-6">
 
     <div className="grid grid-cols-3 gap-6">
       <StatCard />
@@ -31,7 +31,7 @@ const ChartDeshbord = () => {
 
   {/* Right */}
 
-  <div className="col-span-3">
+  <div className="col-span-4">
       <ShipmentType/>
   </div>
 
