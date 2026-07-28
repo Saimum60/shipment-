@@ -5,6 +5,10 @@ import RegisterPage from './pages/RegisterPage';
 import Home from './components/Home';
 import Dashboard from './pages/Dashboard';
 import AllShipment from './shipment/AllShipment';
+import InDashboard from './pages/Invoices & Billing/InDashboard';
+import WareHouse from './components/warehouse/WareHouse';
+import NewInvoice from './pages/newinvoice/NewInvoice';
+
 
 export default function App() {
   const navigate = useNavigate();
@@ -37,10 +41,11 @@ export default function App() {
       <Route path="/calendar" element={<Home />} />
       <Route path="/shipments" element={<AllShipment />} />
       <Route path="/tracking" element={<Home />} />
-      <Route path="/warehouse" element={<Home />} />
+      <Route path="/warehouse" element={<WareHouse />} />
       <Route path="/fleets" element={<Home />} />
       <Route path="/drivers" element={<Home />} />
-      <Route path="/invoices" element={<Home />} />
+      <Route path="/invoices" element={<InDashboard/>} />
+      <Route path="/newshipment" element={<NewInvoice/>} />
     </Routes>
   );
 }

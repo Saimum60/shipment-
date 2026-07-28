@@ -221,7 +221,7 @@ export default function ShipmentsDashboard() {
   }, [activeTab, searchQuery]);
 
   return (
-    <div className="min-h-screen bg-[#f3f3f5] p-3 sm:p-6 text-slate-800 font-sans">
+    <div className="min-h-screen  p-3 sm:p-6 text-slate-800 font-sans">
       <div className="space-y-5 sm:space-y-6">
         
         {/* Header Section */}
